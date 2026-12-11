@@ -40,11 +40,11 @@
       ],
       "properties": [
         {
-          "name": "tngfn:dependabot:ecosystem",
+          "name": "computer-history:dependabot:ecosystem",
           "value": "cargo"
         },
         {
-          "name": "tngfn:dependabot:directory",
+          "name": "computer-history:dependabot:directory",
           "value": "/Packages/WordIndex"
         }
       ]
@@ -63,11 +63,11 @@
       ],
       "properties": [
         {
-          "name": "tngfn:dependabot:ecosystem",
+          "name": "computer-history:dependabot:ecosystem",
           "value": "rust-toolchain"
         },
         {
-          "name": "tngfn:dependabot:directory",
+          "name": "computer-history:dependabot:directory",
           "value": "/Packages/WordIndex"
         }
       ]
@@ -86,11 +86,11 @@
       ],
       "properties": [
         {
-          "name": "tngfn:dependabot:ecosystem",
+          "name": "computer-history:dependabot:ecosystem",
           "value": "github-actions"
         },
         {
-          "name": "tngfn:dependabot:directory",
+          "name": "computer-history:dependabot:directory",
           "value": "/"
         }
       ]
@@ -142,7 +142,7 @@
             ],
             "properties": [
               {
-                "name": "tngfn:watch:path",
+                "name": "computer-history:watch:path",
                 "value": "Sources/FluidAudio/ASR/Cohere"
               }
             ]
@@ -189,23 +189,23 @@
             ],
             "properties": [
               {
-                "name": "tngfn:watch:family",
+                "name": "computer-history:watch:family",
                 "value": "embeddinggemma"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/embeddinggemma-2"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/embeddinggemma-300m"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/embeddinggemma-300m-qat-q4_0-unquantized"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/embeddinggemma-300m-qat-q8_0-unquantized"
               }
             ]
@@ -215,7 +215,7 @@
       },
       "properties": [
         {
-          "name": "tngfn:model:folder",
+          "name": "computer-history:model:folder",
           "value": "embeddinggemma-2-text"
         }
       ]
@@ -261,183 +261,183 @@
             ],
             "properties": [
               {
-                "name": "tngfn:watch:family",
+                "name": "computer-history:watch:family",
                 "value": "siglip"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip-base-patch16-224"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip-base-patch16-256"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip-base-patch16-256-multilingual"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip-base-patch16-384"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip-base-patch16-512"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip-large-patch16-256"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip-large-patch16-384"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip-so400m-patch14-224"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip-so400m-patch14-384"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip-so400m-patch16-256-i18n"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch16-224"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch16-224-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch16-256"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch16-256-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch16-384"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch16-384-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch16-512"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch16-512-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch16-naflex"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch16-naflex-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch32-256"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-base-patch32-256-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-giant-opt-patch16-256"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-giant-opt-patch16-256-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-giant-opt-patch16-384"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-giant-opt-patch16-384-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-large-patch16-256"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-large-patch16-256-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-large-patch16-384"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-large-patch16-384-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-large-patch16-512"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-large-patch16-512-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch14-224"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch14-224-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch14-384"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch14-384-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch16-256"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch16-256-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch16-384"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch16-384-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch16-512"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch16-512-jax"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch16-naflex"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "google/siglip2-so400m-patch16-naflex-jax"
               }
             ]
@@ -447,7 +447,7 @@
       },
       "properties": [
         {
-          "name": "tngfn:model:folder",
+          "name": "computer-history:model:folder",
           "value": "siglip2-base-patch16-256"
         }
       ]
@@ -490,67 +490,67 @@
             ],
             "properties": [
               {
-                "name": "tngfn:watch:family",
+                "name": "computer-history:watch:family",
                 "value": "PP-DocLayout"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayout-L"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayout-M"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayout-S"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayoutV2"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayoutV2_onnx"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayoutV2_safetensors"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayoutV3"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayoutV3_onnx"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayoutV3_safetensors"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayoutV4"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayoutV4_onnx"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayoutV4_safetensors"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayout_plus-L"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayout_plus-L_onnx"
               },
               {
-                "name": "tngfn:watch:known",
+                "name": "computer-history:watch:known",
                 "value": "PaddlePaddle/PP-DocLayout_plus-L_safetensors"
               }
             ]
@@ -560,7 +560,7 @@
       },
       "properties": [
         {
-          "name": "tngfn:model:folder",
+          "name": "computer-history:model:folder",
           "value": "siglip2-base-patch16-256"
         }
       ]
@@ -616,31 +616,31 @@
                   ],
                   "properties": [
                     {
-                      "name": "tngfn:watch:family",
+                      "name": "computer-history:watch:family",
                       "value": "cohere-transcribe"
                     },
                     {
-                      "name": "tngfn:watch:known",
+                      "name": "computer-history:watch:known",
                       "value": "CohereLabs/cohere-transcribe-03-2026"
                     },
                     {
-                      "name": "tngfn:watch:known",
+                      "name": "computer-history:watch:known",
                       "value": "CohereLabs/cohere-transcribe-2.0"
                     },
                     {
-                      "name": "tngfn:watch:known",
+                      "name": "computer-history:watch:known",
                       "value": "CohereLabs/cohere-transcribe-2.0-nano"
                     },
                     {
-                      "name": "tngfn:watch:known",
+                      "name": "computer-history:watch:known",
                       "value": "CohereLabs/cohere-transcribe-2.0-nano-vllm"
                     },
                     {
-                      "name": "tngfn:watch:known",
+                      "name": "computer-history:watch:known",
                       "value": "CohereLabs/cohere-transcribe-2.0-vllm"
                     },
                     {
-                      "name": "tngfn:watch:known",
+                      "name": "computer-history:watch:known",
                       "value": "CohereLabs/cohere-transcribe-arabic-07-2026"
                     }
                   ]
@@ -654,7 +654,7 @@
       },
       "properties": [
         {
-          "name": "tngfn:model:folder",
+          "name": "computer-history:model:folder",
           "value": "cohere-transcribe-2-nano"
         }
       ]
@@ -701,7 +701,7 @@
       },
       "properties": [
         {
-          "name": "tngfn:model:folder",
+          "name": "computer-history:model:folder",
           "value": "cohere-transcribe-2-nano"
         }
       ]
