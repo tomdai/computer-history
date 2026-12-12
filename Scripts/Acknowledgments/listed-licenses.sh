@@ -7,7 +7,7 @@
 #   their own, with the licence's text in a file named LICENSE, LICENCE, COPYING or NOTICE.
 #   evidence.occurrences[].location names the folder.
 # - Models, which are installed beside the app and not kept in the repository. The texts of
-#   their licences are in Licenses/.
+#   their licences are in Scripts/Acknowledgments/ModelLicenses/.
 #
 # For each such component:
 #

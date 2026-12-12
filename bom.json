@@ -162,14 +162,14 @@
         {
           "license": {
             "id": "Apache-2.0",
-            "url": "Licenses/Apache-2.0.txt"
+            "url": "Scripts/Acknowledgments/ModelLicenses/Apache-2.0.txt"
           }
         }
       ],
       "externalReferences": [
         {
           "type": "license",
-          "url": "Licenses/Apache-2.0.txt",
+          "url": "Scripts/Acknowledgments/ModelLicenses/Apache-2.0.txt",
           "hashes": [
             {
               "alg": "SHA-256",
@@ -251,14 +251,14 @@
         {
           "license": {
             "id": "Apache-2.0",
-            "url": "Licenses/Apache-2.0.txt"
+            "url": "Scripts/Acknowledgments/ModelLicenses/Apache-2.0.txt"
           }
         }
       ],
       "externalReferences": [
         {
           "type": "license",
-          "url": "Licenses/Apache-2.0.txt",
+          "url": "Scripts/Acknowledgments/ModelLicenses/Apache-2.0.txt",
           "hashes": [
             {
               "alg": "SHA-256",
@@ -503,14 +503,14 @@
         {
           "license": {
             "id": "Apache-2.0",
-            "url": "Licenses/Apache-2.0.txt"
+            "url": "Scripts/Acknowledgments/ModelLicenses/Apache-2.0.txt"
           }
         }
       ],
       "externalReferences": [
         {
           "type": "license",
-          "url": "Licenses/Apache-2.0.txt",
+          "url": "Scripts/Acknowledgments/ModelLicenses/Apache-2.0.txt",
           "hashes": [
             {
               "alg": "SHA-256",
@@ -636,14 +636,14 @@
         {
           "license": {
             "id": "Apache-2.0",
-            "url": "Licenses/Apache-2.0.txt"
+            "url": "Scripts/Acknowledgments/ModelLicenses/Apache-2.0.txt"
           }
         }
       ],
       "externalReferences": [
         {
           "type": "license",
-          "url": "Licenses/Apache-2.0.txt",
+          "url": "Scripts/Acknowledgments/ModelLicenses/Apache-2.0.txt",
           "hashes": [
             {
               "alg": "SHA-256",
@@ -729,14 +729,14 @@
         {
           "license": {
             "id": "Apache-2.0",
-            "url": "Licenses/Apache-2.0.txt"
+            "url": "Scripts/Acknowledgments/ModelLicenses/Apache-2.0.txt"
           }
         }
       ],
       "externalReferences": [
         {
           "type": "license",
-          "url": "Licenses/Apache-2.0.txt",
+          "url": "Scripts/Acknowledgments/ModelLicenses/Apache-2.0.txt",
           "hashes": [
             {
               "alg": "SHA-256",
@@ -843,14 +843,14 @@
         {
           "license": {
             "id": "MIT",
-            "url": "Licenses/DTLN-aec.txt"
+            "url": "Scripts/Acknowledgments/ModelLicenses/DTLN-aec.txt"
           }
         }
       ],
       "externalReferences": [
         {
           "type": "license",
-          "url": "Licenses/DTLN-aec.txt",
+          "url": "Scripts/Acknowledgments/ModelLicenses/DTLN-aec.txt",
           "hashes": [
             {
               "alg": "SHA-256",
